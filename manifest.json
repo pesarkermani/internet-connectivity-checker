@@ -1,0 +1,25 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icon.png",
+      "16": "icon.png",
+      "48": "icon.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "description": "Check your internet connection status, public IP, and approximate ping — verified against multiple endpoints.",
+  "host_permissions": [
+    "https://api.ipify.org/*",
+    "https://www.google.com/*",
+    "https://cp.cloudflare.com/*"
+  ],
+  "icons": {
+    "128": "icon.png",
+    "16": "icon.png",
+    "48": "icon.png"
+  },
+  "manifest_version": 3,
+  "name": "Internet Connectivity Checker",
+  "permissions": [],
+  "version": "2.1"
+}

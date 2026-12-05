@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="popup.css">
+    <title>Internet Connectivity Checker</title>
+</head>
+<body>
+    <div id="container" class="container">
+        <div class="header">
+            <h1>Internet Status</h1>
+        </div>
+
+        <div id="status-container">
+            <div id="status" class="status">
+                <div id="indicator" class="indicator"></div>
+                <div id="status-text" class="status-text">Checking connection...</div>
+            </div>
+        </div>
+
+        <div id="info" class="info">
+            <span id="ip-address">IP: ...</span><br>
+            <span id="ping-time">Ping: ...</span><br>
+            <span id="via"></span><br>
+            <span id="last-checked"></span>
+        </div>
+
+        <button id="refreshButton" class="refresh-button">Refresh</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
